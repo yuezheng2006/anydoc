@@ -1,0 +1,6 @@
+interface:
+  display_name: "中文文档转 Markdown"
+  short_description: "把办公文档转成可审阅 Markdown"
+  default_prompt: "使用 $convert-documents-to-markdown 把这些文档转换成中文 Agent 可处理的 Markdown，并报告失败文件与限制。"
+policy:
+  allow_implicit_invocation: true
